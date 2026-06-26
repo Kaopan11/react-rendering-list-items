@@ -1,3 +1,6 @@
+import gameOfThronesImage from "../assets/Game of Thrones.jpg";
+import assassinsCreedImage from "../assets/Assassin's Creed.png";
+
 const movies = [
   {
     title: "Avatar",
@@ -67,18 +70,17 @@ const movies = [
   },
   {
     title: "Game of Thrones",
-    year: "2011–",
+    year: "2011-2019",
     runtime: "56 min",
     director: "N/A",
-    image:
-      "https://images-na.ssl-images-amazon.com/images/M/MV5BNDc1MGUyNzItNWRkOC00MjM1LWJjNjMtZTZlYWIxMGRmYzVlXkEyXkFqcGdeQXVyMzU3MDEyNjk@._V1_SX1777_CR0,0,1777,999_AL_.jpg",
+    image: gameOfThronesImage,
     genres: ["Adventure", "Drama", "Fantasy"],
     imdbRating: "9.5",
     imdbVotes: "1,046,830",
   },
   {
     title: "Vikings",
-    year: "2013–",
+    year: "2013-2021",
     runtime: "44 min",
     director: "N/A",
     image:
@@ -89,7 +91,7 @@ const movies = [
   },
   {
     title: "Gotham",
-    year: "2014–",
+    year: "2014-2019",
     runtime: "42 min",
     director: "N/A",
     image:
@@ -100,7 +102,7 @@ const movies = [
   },
   {
     title: "Power",
-    year: "2014–",
+    year: "2014-2020",
     runtime: "50 min",
     director: "N/A",
     image:
@@ -111,7 +113,7 @@ const movies = [
   },
   {
     title: "Narcos",
-    year: "2015–",
+    year: "2015-2021",
     runtime: "49 min",
     director: "N/A",
     image:
@@ -158,15 +160,14 @@ const movies = [
     year: "2016",
     runtime: "N/A",
     director: "Justin Kurzel",
-    image:
-      "https://images-na.ssl-images-amazon.com/images/M/MV5BN2EyYzgyOWEtNTY2NS00NjRjLWJiNDYtMWViMjg5MWZjYjgzXkEyXkFqcGdeQXVyNjUwNzk3NDc@._V1_.jpg",
+    image: assassinsCreedImage,
     genres: ["Action", "Adventure", "Fantasy"],
     imdbRating: "N/A",
     imdbVotes: "N/A",
   },
   {
     title: "Luke Cage",
-    year: "2016–",
+    year: "2016-2018",
     runtime: "55 min",
     director: "N/A",
     image:
